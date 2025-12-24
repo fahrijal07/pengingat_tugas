@@ -202,5 +202,5 @@ function handleUpdate() {
     $stmt->close();
 }
 
-
 ?>
+
